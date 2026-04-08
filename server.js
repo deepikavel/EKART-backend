@@ -22,6 +22,10 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Routes
+app.get("/", (req, res) => { 
+  res.json({ message: "Welcome to the API" });
+});
+
 app.use("/api/v1/user", userRouter);
 app.use("/api/v1/order", orderRouter);
 
